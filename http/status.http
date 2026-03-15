@@ -1,0 +1,10 @@
+###
+GET http://localhost:8080/api/status
+
+###
+POST  http://localhost:8080/api/status
+Content-Type: application/json
+
+{
+    "number": "2a"
+}

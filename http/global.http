@@ -1,0 +1,13 @@
+###
+GET http://localhost:8080/api/global
+
+###
+POST http://localhost:8080/api/global
+Content-Type: application/json
+
+{
+    "nombre": "Cesar",
+    "email": "mail@mail.com",
+    "password": "123456"
+}
+
