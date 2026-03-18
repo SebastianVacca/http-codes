@@ -1,12 +1,17 @@
 ###
+# Clave = Base64(<user>:<password>)
 GET http://localhost:8080/api/users
+Authorization: Basic dXNlcjpwYXNzd29yZA==
 
 ###
 POST http://localhost:8080/api/users
 Content-Type: application/json
+Authorization: Basic YWRtaW46cGFzc3dvcmQ=
 
 {
-    "userName1": "sVacca1",
-    "password1": "1234567",
-    "email1": "sVacca1@gmail.com"
+    "userName": "sVacca1",
+    "password": "1234567",
+    "email": "sVacca1@gmail.com"
 }
+
+###

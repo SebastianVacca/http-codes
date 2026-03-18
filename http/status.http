@@ -1,10 +1,12 @@
 ###
 GET http://localhost:8080/api/status
+Authorization: Basic dXNlcjpwYXNzd29yZA==
 
 ###
 POST  http://localhost:8080/api/status
 Content-Type: application/json
+Authorization: Basic YWRtaW46cGFzc3dvcmQ=
 
 {
-    "number": "2a"
+    "number": "2"
 }
